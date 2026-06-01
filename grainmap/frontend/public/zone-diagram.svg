@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 320" fill="none">
+  <!-- Face/neck stylized outline -->
+  <!-- Head shape -->
+  <ellipse cx="100" cy="80" rx="55" ry="65" fill="#18181b" stroke="#3f3f46" stroke-width="1.5"/>
+
+  <!-- Z1: Upper Cheek (both sides shown as shaded area) -->
+  <path data-zone-id="Z1"
+    d="M55 60 Q45 75 48 95 Q60 105 72 100 Q82 90 80 70 Q70 55 55 60Z
+       M145 60 Q155 75 152 95 Q140 105 128 100 Q118 90 120 70 Q130 55 145 60Z"
+    fill="transparent" stroke="transparent" stroke-width="1"/>
+
+  <!-- Z2: Lower Cheek / Jawline -->
+  <path data-zone-id="Z2"
+    d="M48 95 Q45 110 55 125 Q70 135 85 132 Q95 128 100 125 Q105 128 115 132 Q130 135 145 125 Q155 110 152 95 Q140 105 128 100 Q112 108 100 108 Q88 108 72 100 Q60 105 48 95Z"
+    fill="transparent" stroke="transparent" stroke-width="1"/>
+
+  <!-- Z3: Upper Lip / Mustache -->
+  <path data-zone-id="Z3"
+    d="M85 132 Q90 145 100 148 Q110 145 115 132 Q105 128 100 125 Q95 128 85 132Z"
+    fill="transparent" stroke="transparent" stroke-width="1"/>
+
+  <!-- Z4: Chin -->
+  <path data-zone-id="Z4"
+    d="M85 132 Q80 155 100 162 Q120 155 115 132 Q105 140 100 142 Q95 140 85 132Z"
+    fill="transparent" stroke="transparent" stroke-width="1"/>
+
+  <!-- Z5: Under-Jaw -->
+  <path data-zone-id="Z5"
+    d="M55 125 Q60 145 75 152 Q88 158 100 158 Q112 158 125 152 Q140 145 145 125 Q130 135 115 132 Q110 145 100 148 Q90 145 85 132 Q70 135 55 125Z"
+    fill="transparent" stroke="transparent" stroke-width="1"/>
+
+  <!-- Neck body -->
+  <rect x="70" y="158" width="60" height="80" rx="4" fill="#18181b" stroke="#3f3f46" stroke-width="1.5"/>
+  <!-- Collar -->
+  <path d="M65 238 Q75 250 100 255 Q125 250 135 238" stroke="#3f3f46" stroke-width="1.5" stroke-linecap="round"/>
+
+  <!-- Z6: Front Neck Center -->
+  <path data-zone-id="Z6"
+    d="M82 162 Q80 185 80 210 Q88 215 100 215 Q112 215 120 210 Q120 185 118 162 Q110 166 100 166 Q90 166 82 162Z"
+    fill="transparent" stroke="transparent" stroke-width="1"/>
+
+  <!-- Z7: Side Neck Left -->
+  <path data-zone-id="Z7"
+    d="M70 158 Q60 165 58 190 Q58 215 70 225 Q78 228 82 225 Q80 200 80 175 Q76 166 70 158Z"
+    fill="transparent" stroke="transparent" stroke-width="1"/>
+
+  <!-- Z8: Side Neck Right -->
+  <path data-zone-id="Z8"
+    d="M130 158 Q140 165 142 190 Q142 215 130 225 Q122 228 118 225 Q120 200 120 175 Q124 166 130 158Z"
+    fill="transparent" stroke="transparent" stroke-width="1"/>
+
+  <!-- Zone boundary lines (subtle) -->
+  <!-- Cheek to jawline divide -->
+  <path d="M48 95 Q72 103 100 103 Q128 103 152 95" stroke="#27272a" stroke-width="1" stroke-dasharray="3 3"/>
+  <!-- Jaw to upper lip -->
+  <path d="M55 125 Q72 133 85 132 M115 132 Q128 133 145 125" stroke="#27272a" stroke-width="1" stroke-dasharray="3 3"/>
+  <!-- Upper lip to chin -->
+  <path d="M85 132 Q93 145 100 148 Q107 145 115 132" stroke="#27272a" stroke-width="1" stroke-dasharray="3 3"/>
+  <!-- Chin to under-jaw -->
+  <path d="M80 152 Q100 162 120 152" stroke="#27272a" stroke-width="1" stroke-dasharray="3 3"/>
+  <!-- Under-jaw to neck -->
+  <path d="M70 158 Q100 168 130 158" stroke="#27272a" stroke-width="1" stroke-dasharray="3 3"/>
+  <!-- Neck center dividers -->
+  <path d="M82 162 Q82 220 82 225 M118 162 Q118 220 118 225" stroke="#27272a" stroke-width="1" stroke-dasharray="3 3"/>
+
+  <!-- Facial features (minimal) -->
+  <!-- Eyes -->
+  <ellipse cx="83" cy="72" rx="7" ry="5" fill="#27272a" stroke="#52525b" stroke-width="1"/>
+  <ellipse cx="117" cy="72" rx="7" ry="5" fill="#27272a" stroke="#52525b" stroke-width="1"/>
+  <circle cx="83" cy="72" r="2.5" fill="#52525b"/>
+  <circle cx="117" cy="72" r="2.5" fill="#52525b"/>
+  <!-- Nose -->
+  <path d="M97 75 Q95 88 93 92 Q97 95 100 95 Q103 95 107 92 Q105 88 103 75" stroke="#3f3f46" stroke-width="1" stroke-linecap="round" fill="none"/>
+  <!-- Mouth hint -->
+  <path d="M92 118 Q100 124 108 118" stroke="#3f3f46" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+
+  <!-- Zone labels -->
+  <text x="62" y="82" font-family="system-ui" font-size="7" fill="#52525b" text-anchor="middle">Z1</text>
+  <text x="138" y="82" font-family="system-ui" font-size="7" fill="#52525b" text-anchor="middle">Z1</text>
+  <text x="65" y="118" font-family="system-ui" font-size="7" fill="#52525b" text-anchor="middle">Z2</text>
+  <text x="135" y="118" font-family="system-ui" font-size="7" fill="#52525b" text-anchor="middle">Z2</text>
+  <text x="100" y="144" font-family="system-ui" font-size="7" fill="#52525b" text-anchor="middle">Z3</text>
+  <text x="100" y="156" font-family="system-ui" font-size="7" fill="#52525b" text-anchor="middle">Z4</text>
+  <text x="100" y="170" font-family="system-ui" font-size="7" fill="#52525b" text-anchor="middle">Z5</text>
+  <text x="100" y="195" font-family="system-ui" font-size="7" fill="#52525b" text-anchor="middle">Z6</text>
+  <text x="66" y="198" font-family="system-ui" font-size="7" fill="#52525b" text-anchor="middle">Z7</text>
+  <text x="134" y="198" font-family="system-ui" font-size="7" fill="#52525b" text-anchor="middle">Z8</text>
+</svg>
