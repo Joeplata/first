@@ -12,6 +12,8 @@ class ZoneAnalysis(BaseModel):
     conflict_description: Optional[str] = None
     shave_instruction: str
     visible_irritation: bool
+    irritation_level: str = "none"  # "none" | "mild" | "moderate" | "severe"
+    irritation_description: Optional[str] = None
 
 
 class GrainMapResult(BaseModel):
